@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>timeApp</title>
+        <link rel="stylesheet" href="time.css">
+    </head>
+    <body>
+        <div id ="startScreen" >
+             <h1>Select Timer</h1>
+             <button id="stopwatchMode" class="modes">Stopwatch</button>
+            <br>
+             <button id="countdownMode" class="modes">Countdown</button>
+             </div>
+        
+
+        <div id="stopwatchScreen" class="hidden">
+            <button id="swBack" class="glassBack">Back</button>
+            <h2 id="swDisplay">00:00:00</h2>
+            <button class="Button" id="swStart" >Start</button>
+
+            <button class="Button" id="swReset" >Reset</button>
+        </div>
+
+        <div id="countdownScreen" class="hidden">
+            <button id="cdBack" class="glassBack">Back</button>
+            <br>
+    
+            <h2 id="cdDisplay">00:00:00</h2>
+
+        <select name="hours" id="hours"></select>
+        <select name="min" id="min"></select>
+        <select name="sec" id="sec"></select>
+        <br>
+            <button class="Button" id="cdStart" >Start</button>
+            <button class="Button" id="cdStop" >Stop</button>
+            <button class="Button" id="cdContinue" >Continue</button>
+            <button class="Button" id="cdReset" >Reset</button>
+
+        </div>
+
+      
+
+        
+       
+
+        <script src ="time.js"></script>
+    </body>
+</html>

@@ -1,0 +1,125 @@
+.Button{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    background-color: cornflowerblue;
+    transition: transform 0.1s, box-shadow 0.1s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.Button:active{
+    transform:translateY(3px) scale(0.97);
+     box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.Button:hover {
+  background-color: royalblue;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}   
+
+.hidden{
+    display:none;
+}
+
+
+.modes{
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+
+    padding: 24px 40px; 
+    font-size: 1.4rem;
+}
+
+
+body {
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(images/mysticalForest.jpg);
+    background-size: cover;
+     background-position: center;
+    width: 100%;
+    min-height: 100dvh;
+}
+
+body.bg-stopwatchScreen{
+    background-image: url(images/redSky.jpg);
+}
+
+body.bg-countdownScreen{
+    background-image: url(images/mountainlake.jpg);
+}
+
+#startScreen,
+#stopwatchScreen,
+#countdownScreen {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    color: white;
+    text-align: center;
+}
+
+#swback,#cdBack {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+}
+
+
+
+select {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    color: white;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    padding: 8px 14px;
+    font-size: 1rem;
+    cursor: pointer;
+    color-scheme: dark;
+    
+}
+
+option {
+    background: #1b2a3d;
+    color: white;
+}
+
+select:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.glassBack {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    color: white;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+
+    padding: 8px 16px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.glassBack:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
